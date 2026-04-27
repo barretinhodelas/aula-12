@@ -1,76 +1,87 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-  <meta charset="UTF-8">
-  <title>Site de Música</title>
+<meta charset="UTF-8">
+<title>Links de Música</title>
 
-  <style>
-    body {
-      font-family: Arial;
-      text-align: center;
-      background-color: #f0f0f0;
-    }
-
-    .container {
-      display: flex;
-      justify-content: space-around;
-      margin-top: 50px;
-    }
-
-    .box {
-      width: 40%;
-      padding: 20px;
-      background: white;
-      border: 2px solid gray;
-    }
-
-    a {
-      display: block;
-      margin: 10px;
-      text-decoration: none;
-      color: black;
-    }
-
-    /* Passar o mouse */
-    a:hover {
-      color: blue;
-    }
-
-    /* Clicar */
-    a:active {
-      color: red;
-    }
-
-    /* Antes */
-    a::before {
-      content: "♬ ";
-    }
-
-    /* Depois */
-    a::after {
-      content: " ♬";
-    }
-  </style>
+<!-- ligação com o CSS externo -->
+<link rel="stylesheet" href="style.css">
 
 </head>
+
 <body>
 
-  <h1>Plataformas de Música</h1>
+<!-- ===== DIV 1 ===== -->
+<div class="div1">
+    <h2>Plataformas de Música</h2>
 
-  <div class="container">
+    <a href="https://www.spotify.com" target="_blank">Spotify</a><br>
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+</div>
 
-    <div class="box">
-      <h2>Streaming</h2>
-      <a href="https://www.spotify.com" target="_blank">Spotify</a>
-      <a href="https://www.youtube.com" target="_blank">YouTube</a>
-    </div>
+<!-- ===== DIV 2 ===== -->
+<div class="div2">
+    <h2>Outros Serviços</h2>
 
-    <div class="box">
-      <h2>Outros</h2>
-      <a href="https://music.amazon.com" target="_blank">Amazon Music</a>
-    </div>
-
-  </div>
+    <a href="https://music.amazon.com" target="_blank">Amazon Music</a>
+</div>
 
 </body>
 </html>
+
+
+
+/* ===== ESTILO GERAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    margin: 20px;
+}
+
+/* ===== DIV 1 ===== */
+.div1 {
+    background-color: #f0f0f0;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* ===== DIV 2 ===== */
+.div2 {
+    background-color: #d0eaff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* ===== LINKS ===== */
+a {
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+    display: inline-block;
+    margin: 8px 0;
+    transition: 0.3s;
+}
+
+/* ===== PSEUDO-ELEMENTOS ===== */
+a::before {
+    content: "♬ ";
+}
+
+a::after {
+    content: " ♬";
+}
+
+/* ===== PSEUDO-CLASSES ===== */
+a:hover {
+    color: green;
+    transform: scale(1.05);
+}
+
+a:active {
+    color: red;
+}
+
+a:visited {
+    color: purple;
+}
